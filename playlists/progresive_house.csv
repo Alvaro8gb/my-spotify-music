@@ -1,0 +1,341 @@
+Index,Type,Track Name,Artists,Duration,Popularity,Release Date
+0,track,Free,Third Party,228971,45,2019-03-15
+1,track,Pizza,Martin Garrix,255102,53,2017-08-25
+2,track,Rescue Me,"DubVision, Vigel, Nino Lucarelli",187382,30,2019-06-14
+3,track,Calling (Lose My Mind),"Sebastian Ingrosso, Alesso, Ryan Tedder",373794,41,2012-01-01
+4,track,No Sleep (feat. Bonn),"Martin Garrix, Bonn",207094,59,2019-02-21
+5,track,All This Love,"Alesso, Noonie Bao",251400,46,2015-05-22
+6,track,Love You Forever,"Nicky Romero, Stadiumx, Sam Martin",234609,36,2019-06-21
+7,track,Save The World,Swedish House Mafia,213337,70,2011-05-13
+8,track,Let Me Feel - Volt & State Remix,"Nicky Romero, Vicetone, When We Are Wild, Hille Stellingwerf, Volt & State",309356,13,2015-02-09
+9,track,Freeze Time - Original Mix,"Manse, Alice Berg",281193,0,2015-04-27
+10,track,Calling (Lose My Mind) - Radio Edit,"Sebastian Ingrosso, Alesso, Ryan Tedder",205440,3,2012-01-01
+11,track,New Earth,"FABV, Philip Matta",259472,11,2019-02-15
+12,track,Warriors - Original Mix,"Nicky Romero, Volt & State",336377,0,2015-03-30
+13,track,Dreamer - Matisse & Sadko Remix,"Axwell /\ Ingrosso, Matisse & Sadko",250809,0,2018-02-02
+14,track,SATRN,deadmau5,415447,0,2019-11-15
+15,track,I Can't Stop Drinking About You - Chainsmokers Remix,"Bebe Rexha, The Chainsmokers",263960,42,2014-08-25
+16,track,Starlight (Could You Be Mine) - Otto Knows Remix,"Don Diablo, Matt Nash, Otto Knows",382839,28,2014-03-18
+17,track,Heroes (we could be),"Alesso, Tove Lo",210013,73,2015-05-22
+18,track,Sandcastles - Radio Edit,Volt & State,193124,34,2015-10-05
+19,track,Break Through The Silence - Radio Edit,"Martin Garrix, Matisse & Sadko",204772,44,2015-07-20
+20,track,Rising Sun - Radio Edit,"Manse, Chris Jones",195000,0,2015-08-07
+21,track,Drown (feat. Clinton Kane) - Nicky Romero Remix,"Martin Garrix, Clinton Kane, Nicky Romero",187380,35,2020-04-03
+22,track,Burn Out (feat. Dewain Whitmore),"Martin Garrix, Justin Mylo, Dewain Whitmore",200322,56,2018-09-14
+23,track,Symphony,"Sick Individuals, Nevve",202148,0,2018-10-26
+24,track,Back To Life,"DubVision, AFROJACK",201259,40,2019-08-16
+25,track,In My Blood,Alesso,183000,36,2015-05-22
+26,track,This I Vow,"Armin van Buuren, MaRLo, Mila Josef",220583,41,2020-04-03
+27,track,Seek Bromance - Avicii Vocal Edit,"Tim Berg, Avicii",203960,55,2010-10-22
+28,track,Ocean (feat. Khalid) - DubVision Remix,"Martin Garrix, Khalid, DubVision",315000,37,2018-07-20
+29,track,Be My Love - DubVision Remix,"Syzz, Taku-Hero, DubVision",176250,0,2019-06-21
+30,track,Inception (Ultra Live Anthem 2019),Lucas & Steve,186549,28,2019-04-26
+31,track,Know You Better,"Stadiumx, Metrush",216393,34,2019-07-18
+32,track,Ups & Downs,"W&W, Nicky Romero",182192,38,2019-04-12
+33,track,Strings Again,Matisse & Sadko,186964,36,2020-03-20
+34,track,High On Life (feat. Bonn),"Martin Garrix, Bonn",230761,71,2018-07-29
+35,track,Faith (feat. Chalud),"DJ Nano, Chalud",185693,7,2018-06-15
+36,track,Toulouse - Bobby Anthony Vocal Mix,Nicky Romero,178124,51,2012-03-02
+37,track,Novell (Mix Cut) - Original Mix,Nicky Romero,264843,27,2016-05-19
+38,track,In Your Eyes (feat. Alida) - Nicky Romero Remix,"Robin Schulz, Alida, Nicky Romero",198095,35,2020-05-08
+39,track,Where Have You Gone (Anywhere),Lucas & Steve,158602,45,2018-09-28
+40,track,Nothing Really Matters - Afrojack Remix,Mr. Probz,199246,0,2015-02-20
+41,track,Don't Look Down (feat. Usher),"Martin Garrix, USHER",223139,65,2015-03-17
+42,track,The King (with Dzeko),"Dimitri Vangelis & Wyman, Dzeko",209493,33,2019-06-14
+43,track,Falling,"Nicky Romero, Timmy Trumpet",190078,31,2020-02-21
+44,track,No Sleep (feat. Bonn) - DubVision Remix,"Martin Garrix, Bonn, DubVision",239062,47,2019-12-31
+45,track,One Last Time,"Alesso, DubVision",240383,41,2020-03-06
+46,track,New Memories,"DubVision, AFROJACK",194655,43,2017-12-08
+47,track,Dreamer - Nicky Romero Remix,"Martin Garrix, Mike Yung, Nicky Romero",224761,34,2018-12-07
+48,track,All You Need To Know (feat. Calle Lehmann),"Gryffin, SLANDER, Calle Lehmann",238458,51,2019-03-27
+49,track,Sweet Escape,"Alesso, Sirena",232533,54,2015-05-22
+50,track,Ahead of Us - Radio Edit,"Tom Swoon, Lush & Simon",196875,31,2014-04-08
+51,track,Mistaken (feat. Alex Aris),"Martin Garrix, Matisse & Sadko, Alex Aris",282480,47,2019-03-31
+52,track,Dawnbreaker,"Tiësto, Matisse & Sadko",158650,27,2018-03-27
+53,track,Our Love,Danny Valen,292500,0,2020-07-17
+54,track,Lost Soul,Deniz Koyu,230624,33,2019-08-30
+55,track,Diamonds,Timmy Trumpet,227200,39,2020-04-17
+56,track,Escape,"Thomas Gold, Kosling, David Shane",191718,0,2020-01-17
+57,track,Penny,Dimitri Vangelis & Wyman,199244,0,2019-03-29
+58,track,Daydreams,"ARTY, Cimo Fränkel",177656,42,2019-10-04
+59,track,Where Are You Now,Stadiumx,157968,25,2019-11-15
+60,track,Remember,Third Party,228661,0,2019-03-15
+61,track,With Or Without You - Jac & Harri Remix,"Maddix, Jac & Harri",189726,0,2019-11-29
+62,track,You Are Not Alone,"WildVibes, Patrick Key, David Shane",200624,0,2019-01-11
+63,track,Moving On Without You,"Warren, SƠN, Emelie Cyréus",206250,0,2019-03-22
+64,track,Do It Again,"Rich Edwards, Victoria Voss",195000,0,2020-06-17
+65,track,Way Back Home,"Blackcode, 9Lives, Heleen",195039,0,2019-10-11
+66,track,Vertigo,"Axwanging, Roone, Revealed Recordings",174149,0,2017-11-10
+67,track,Belong,"Axwell, Shapov",204375,36,2016-09-16
+68,track,I Need You To Know,"Armin van Buuren, Nicky Romero, Ifimay",180000,11,2020-07-10
+69,track,Paradise,"Nicky Romero, Deniz Koyu, Walk off the Earth",215336,22,2018-09-28
+70,track,Destiny,"Nicky Romero, Deniz Koyu, Alexander Tidebrink",253440,33,2020-04-17
+71,track,Body Back (feat. Maia Wright) - Deniz Koyu Remix,"Gryffin, Maia Wright, Deniz Koyu",257399,36,2020-01-30
+72,track,Coming Home,"Dimitri Vangelis & Wyman, Mike Perry",207998,1,2020-05-08
+73,track,In And Out Of Love - ilan Bluestone & Maor Levi Remix,"Armin van Buuren, Sharon Den Adel, Ilan Bluestone, Maor Levi",263432,22,2020-07-31
+74,track,Stay The Night - Featuring Hayley Williams Of Paramore,"Zedd, Hayley Williams",217346,66,2014-01-01
+75,track,Changes,"Mike Perry, Dimitri Vangelis & Wyman, TEN TIMES, The Companions",142019,0,2019-04-12
+76,track,Payback,"Dimitri Vangelis & Wyman, Steve Angello",349489,48,2015-02-16
+77,track,Levels - Radio Edit,Avicii,199906,75,2011-10-28
+78,track,Secrets,"Tiësto, KSHMR, VASSY",250946,65,2015-05-18
+79,track,If I Lose Myself - Alesso vs OneRepublic,"OneRepublic, Alesso",215186,73,2014-01-01
+80,track,Forbidden Voices,Martin Garrix,230634,60,2015-02-23
+81,track,Lovers on the Sun (feat. Sam Martin) - Stadiumx Remix; Listenin' Continuous Mix,"David Guetta, Sam Martin, David Nagy, Stadium X, Zsolt Milichovszki",217787,28,2015-11-27
+82,track,Hurt,"NERVO, Frida Sundemo",206718,0,2020-06-19
+83,track,"Belong - Axwell, Years Remode Edit","Axwell, Shapov, Years",217500,37,2016-09-16
+84,track,Wildest Dream,"Thomas Gold, Kosling, Matthew Steeper",187510,34,2019-03-15
+85,track,Together,"Martin Garrix, Matisse & Sadko",221274,46,2016-10-28
+86,track,Spotless,"Martin Garrix, Jay Hardway",195004,38,2016-10-28
+87,track,Hold On (feat. Michel Zitron),"Martin Garrix, Matisse & Sadko, Michel Zitron",244453,47,2019-12-27
+88,track,WIEE (feat. Mesto),"Martin Garrix, Mesto",203452,37,2016-10-28
+89,track,Sun Is Never Going Down (feat. Dawn Golden),"Martin Garrix, Dawn Golden",204418,38,2016-10-28
+90,track,Poison,Martin Garrix,248447,48,2015-11-02
+91,track,Lasting Lover - Tiësto Remix,"Sigala, James Arthur, Tiësto",212392,44,2020-09-14
+92,track,On My Way,"Axwell /\ Ingrosso, Axwell, Sebastian Ingrosso",264800,55,2017-07-28
+93,track,Our Story - Radio Edit,Mako,208125,44,2014-07-28
+94,track,I Am - Radio Edit,"Sick Individuals, Axwell, Taylr Renee",204044,33,2013-01-01
+95,track,Do Or Die - Afrojack vs. THIRTY SECONDS TO MARS Remix,"AFROJACK, Thirty Seconds To Mars",278174,49,2014-01-01
+96,track,Bad (feat. Vassy) - Radio Edit,"David Guetta, Showtek, VASSY",170625,70,2014-11-10
+97,track,Don't You Worry Child - Radio Edit,"Swedish House Mafia, John Martin",212862,82,2012-09-14
+98,track,How You Love Me,"3LAU, Bright Lights",210468,46,2014-01-01
+99,track,City Of Dreams - Radio Edit,"Dirty South, Alesso, Ruben Haze",226866,60,2013-01-01
+100,track,Red Lights,Tiësto,262200,68,2014-06-13
+101,track,Backlash - Martin Garrix Radio Edit,"DubVision, Martin Garrix",172913,31,2014-07-21
+102,track,I Should Have Walked Away,"KAAZE, Nino Lucarelli",202153,0,2019-10-04
+103,track,I Want It All,Lucas & Steve,191834,39,2020-10-16
+104,track,Letters,Lucas & Steve,191000,42,2020-10-16
+105,track,When In Rome - Mark Sixma Remix,"GATTÜSO, Damon Sharpe, Mark Sixma",189843,36,2019-09-11
+106,track,Smile - Kaskade Edit,"Galantis, Kaskade",281484,12,2014-01-27
+107,track,Faded - Tiesto's Northern Lights Remix,"Alan Walker, Tiësto",250280,48,2016-04-29
+108,track,Make My World - Radio Mix,"Last Seen, Ner Levy, Scarlett",214687,2,2021-02-28
+109,track,Last Chance,"Kaskade, Project 46",258281,0,2013-09-10
+110,track,Out Of This Town,"Hardwell, VINAI, Cam Meekins",195200,1,2018-10-05
+111,track,Never Be Lonely (feat. Envy Monroe),"Blasterjaxx, Envy Monroe",192000,24,2019-06-07
+112,track,Rise - Thomas Gold Remix,"Nicky Romero, Stadiumx, Matluck, Thomas Gold",225937,9,2018-10-10
+113,track,Letting Go,"Hogland, KIDDO",192088,46,2019-06-07
+114,track,Take Me Away,Third Party,234012,0,2020-03-27
+115,track,Children,"MATTN, Klaas, Roland Clark",158437,44,2019-04-26
+116,track,Lovefool - Nicky Romero Remix,"twocolors, Nicky Romero",209500,49,2020-09-30
+117,track,Post Malone (feat. RANI) - GATTÜSO Remix,"Sam Feldt, RANI, GATTÜSO",207619,45,2019-08-29
+118,track,Outlaws,"Manse, JRL, Jonny Rose",217500,0,2019-10-25
+119,track,Sun Is Shining,"Axwell /\ Ingrosso, Axwell, Sebastian Ingrosso",254653,69,2017-07-28
+120,track,Chemicals - Radio Edit,"Tiësto, Don Diablo, Thomas Troelsen",222075,28,2016-09-25
+121,track,Reload - Radio Edit,"Sebastian Ingrosso, Tommy Trash, John Martin",221272,69,2013-01-01
+122,track,Gold Skies (feat. Aleesia) - Radio Edit,"Sander van Doorn, Martin Garrix, DVBBS, Aleesia",235327,49,2014-06-16
+123,track,Rays Of Light,Broiler,232666,33,2014-06-06
+124,track,Runaway - Radio Edit,Pierce Fulton,193124,0,2014-05-27
+125,track,Everyday Of My Life - VIP Mix,Third Party,329003,35,2017-02-24
+126,track,Make Believe,Quintino,194531,20,2019-10-11
+127,track,Take Me Home,"Thomas Gold, Harrison, HIIO",210345,29,2015-05-25
+128,track,Erase You,"KAAZE, MILLENNIAL",209076,0,2020-05-22
+129,track,One More Day - Nicky Romero Remix,"AFROJACK, Jewelz & Sparks, Nicky Romero",240893,34,2018-08-31
+130,track,Million Miles,Mark Sixma,202968,42,2020-01-24
+131,track,This Is What It Feels Like,"Armin van Buuren, Trevor Guthrie",204360,74,2013-05-03
+132,track,Ten Feet Tall,"AFROJACK, WRABEL",229149,62,2014-01-01
+133,track,Pumpin Blood - The Jane Doze Remix,"NONONO, The Jane Doze",234013,0,2015-07-31
+134,track,I Love It (feat. Charli XCX) - Tiesto Remix,"Icona Pop, Charli xcx",310717,0,2015-07-31
+135,track,Moonlight (feat. Danyka Nadeau & Badjack),"Disco Fries, Badjack, Danyka Nadeau",212343,29,2019-05-10
+136,track,A LIGHT THAT NEVER COMES REMIX - Vicetone Remix,"Linkin Park, Steve Aoki, Vicetone",233245,0,2014-01-21
+137,track,Keep Our Love Alive,"AFROJACK, Matthew Koma",252997,41,2014-01-01
+138,track,Midnight Sun,"Nicky Romero, Florian Picasso",145039,29,2019-05-10
+139,track,I Wanna Know - Alesso & Deniz Koyu Remix,"Alesso, Nico & Vinz, Deniz Koyu",326960,37,2016-05-13
+140,track,Dreams,"Feenixpawl, Sheco, Georgi Kay",211875,26,2018-11-23
+141,track,Mistake,"Dim3nsion, DJ Nano",186666,14,2021-07-02
+142,track,Heroes Tonight,"Janji, Johnning",208139,5,2015-06-09
+143,track,Take Me,"Tiësto, Kyler England",362332,26,2013-01-01
+144,track,Enjoy the Ride,Krewella,211693,46,2013-09-20
+145,track,A Sky Full of Stars - Hardwell Remix,"Coldplay, Hardwell, Robbert van de Corput",313124,0,2015-07-31
+146,track,Yottabyte,Martin Garrix,210004,39,2018-10-19
+147,track,Glitch,"Martin Garrix, Julian Jordan",185161,40,2018-12-14
+148,track,Dear Boy,Avicii,479333,52,2013-09-16
+149,track,Carry You Home (feat. StarGate & Aloe Blacc),"Tiësto, Stargate, Aloe Blacc",192731,48,2017-09-29
+150,track,Home (feat. Bonn),"Martin Garrix, Bonn",239067,48,2019-08-16
+151,track,Lions in the Wild,"Martin Garrix, Third Party",211889,54,2016-05-27
+152,track,Have No Fear,Third Party,256023,41,2017-02-24
+153,track,Steal The Moon,DubVision,195000,39,2018-07-13
+154,track,Turn It Around - Radio Edit,DubVision,190866,34,2014-11-24
+155,track,When We Were Young,"Still Young, Kosling, OMZ",188453,27,2019-05-24
+156,track,You're Not Alone,"ARTY, Griff Clawson",236190,31,2020-01-31
+157,track,Hearts on Fire - Timmy Trumpet Remix,"ILLENIUM, Dabin, Lights, Timmy Trumpet",210860,33,2021-02-19
+158,track,Hope,DubVision,203711,29,2019-07-19
+159,track,Take Me Home (feat. Bebe Rexha) - The Chainsmokers Remix; Radio Edit,"Cash Cash, Bebe Rexha, The Chainsmokers",220000,0,2015-07-31
+160,track,Footprints,"Tiësto, Cruickshank",257053,38,2014-06-13
+161,track,Set Yourself Free,"Tiësto, Krewella",279160,32,2014-06-13
+162,track,Last Train,"Tiësto, Firebeatz, Ladyhawke",288573,36,2014-06-13
+163,track,Don't Hide Your Light,"Tiësto, MOTi, Denny White",195320,22,2014-06-13
+164,track,United As One,Mark Sixma,217851,36,2017-07-14
+165,track,Without You (feat. Sandro Cavazza),"Avicii, Sandro Cavazza",181672,73,2017-08-10
+166,track,Anywhere For You - Tiësto VS. Dzeko & Torres Remix,"John Martin, Tiësto",347206,32,2014-01-01
+167,track,Safe And Sound - Dzeko And Torres’ Digital Dreamin Remix,"Capital Cities, Dzeko & Torres",343033,0,2013
+168,track,Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) - Cedric Gervais Remix,"Lana Del Rey, Cedric Gervais",214912,75,2013-02-01
+169,track,Heartbeat,"Vicetone, Collin McLoughlin",393750,0,2013-03-02
+170,track,Remember the Summer (feat. Karra),"Ummet Ozcan, Frogmonster, Karra",170624,44,2021-06-04
+171,track,Blame (feat. John Newman),"Calvin Harris, John Newman",212960,81,2014-10-31
+172,track,Escape - Radio Edit,"3LAU, Paris & Simo, Bright Lights",186093,0,2013-09-20
+173,track,Live Forever,Third Party,241875,47,2017-02-24
+174,track,The One,W&W,148738,39,2015-06-29
+175,track,Hollow,DubVision,211250,27,2015-08-21
+176,track,In Your Eyes,"Steve Brian, Eric Lumiere",186093,27,2018-12-07
+177,track,Just One Last Time (feat. Taped Rai),"David Guetta, Alexander Ryberg, Taped Rai, Tom Liljegren",227106,52,2012-12-07
+178,track,Fade Into Darkness - Vocal Radio Mix,Avicii,198133,55,2011-07-22
+179,track,Resilient (ft. Aitana) [Tiësto Remix],"Katy Perry, Tiësto, Aitana",198946,43,2020-11-13
+180,track,I Could Be The One (Avicii Vs. Nicky Romero) - Radio Edit,"Avicii, Nicky Romero",208320,59,2012-01-01
+181,track,Titanium (feat. Sia) - Alesso Remix,"David Guetta, Sia, Alesso",403809,42,2011-12-09
+182,track,Sandcastles - Original Mix Edit,Volt & State,244687,24,2015-10-05
+183,track,Carry On - Nicky Romero Remix,"Kygo, Rita Ora, Nicky Romero",175312,42,2019-05-30
+184,track,Body Dancing,"Qulinez, Belle Humble",198468,38,2018-10-26
+185,track,Heaven (feat. Veronica),"Dzeko, Riggi & Piros, Veronica",195000,43,2019-01-04
+186,track,If It Wasn't For You,Alesso,232480,49,2015-05-22
+187,track,Moth To A Flame (with The Weeknd),"Swedish House Mafia, The Weeknd",234000,8,2021-10-22
+188,track,Need It,Jay Hardway,194928,24,2017-07-24
+189,track,Silence - Tiësto's Big Room Remix,"Marshmello, Khalid, Tiësto",202153,45,2017-10-13
+190,track,Keep Me Close,"JEFFREY SUTORIUS, Timmo Hendriks",177624,29,2020-09-25
+191,track,Prisoners,"Carlos Jean, DJ Nano, Ferrara",249374,25,2013-03-12
+192,track,iPad - Codeko Remix,"The Chainsmokers, Codeko",207663,25,2022-04-15
+193,track,Sunrise,"ARTY, April Bender",198223,47,2018-01-19
+194,track,So Good To Me,ARTY,216257,37,2022-04-15
+195,track,Only You,"Alesso, Sentinel",145174,54,2022-03-25
+196,track,Tired,"Alan Walker, Gavin James",192111,61,2017-05-19
+197,track,Reboot,"Martin Garrix, Vluarr",163928,38,2022-04-29
+198,track,Oxygen,"Martin Garrix, DubVision, Jordan Grace",189921,40,2022-04-29
+199,track,Starlight (Keep Me Afloat),"Martin Garrix, DubVision, Shaun Farrugia",202670,48,2022-04-29
+200,track,Lonely Together (feat. Rita Ora),"Avicii, Rita Ora",181812,62,2017-08-10
+201,track,Who Do You Love,"ARTY, Rozzi",208253,43,2022-02-25
+202,track,Tim,ARTY,226875,39,2018-07-27
+203,track,Hurricane - Arty Remix,"Halsey, ARTY",224520,55,2015-03-03
+204,track,Stranger Things (feat. OneRepublic),"Kygo, OneRepublic",221440,58,2017-11-03
+205,track,Come With Me,Third Party,227812,7,2018-11-09
+206,track,We Found Love - Radio Edit,"Third Party, GVN, Errol Reid",205714,25,2020-11-13
+207,track,Fall Apart,DubVision,163333,31,2017-06-30
+208,track,Shadows,Third Party,232440,17,2019-03-15
+209,track,Million Voices,Armin van Buuren,187150,35,2019-10-25
+210,track,Like Home - Radio Edit,"Nicky Romero, NERVO",200156,27,2013
+211,track,Next to Me,Otto Knows,202169,59,2015-05-08
+212,track,Waiting For Love,Avicii,230613,81,2015-10-02
+213,track,Byte,"Martin Garrix, Brooks",285089,48,2017-04-07
+214,track,Drifting Away,"Audien, Joe Jury",198750,52,2022-09-09
+215,track,The Only Way Is Up,"Martin Garrix, Tiësto",258440,57,2015-05-18
+216,track,Every Teardrop Is A Waterfall (Coldplay Vs. Swedish House Mafia),"Coldplay, Swedish House Mafia",408828,50,2012-01-01
+217,track,Wait For Me,"Steve Brian, Christian Carcamo",217142,32,2018-12-07
+218,track,Fire & Gold,"Morgan Page, VIVID, ALLÉ, Damon Sharpe",154044,38,2019-06-21
+219,track,Higher Place - Afrojack Remix,"Dimitri Vegas, Like Mike, Neyo, AFROJACK",195585,0,2016-01-08
+220,track,The Light - Radio Edit,"Disco Fries, Niko The Kid",213750,29,2014-07-14
+221,track,Anthems,Volt & State,195234,29,2016-06-17
+222,track,Now or Never,Matisse & Sadko,171785,28,2020-07-10
+223,track,City Of Lights,"Lush & Simon, XOV",204375,36,2014-04-28
+224,track,Colors,"Tritonal, Paris Blohm, Sterling Fox",358812,0,2014-09-12
+225,track,Daylight,"Yves V, Dimitri Vangelis & Wyman",227404,30,2016-05-23
+226,track,Wake Up - Radio Edit,Jay Hardway,179182,31,2015-07-10
+227,track,Apollo,"Hardwell, Amba Shepherd",209765,55,2013-11-15
+228,track,Northern Lights,Third Party,300730,31,2019-03-15
+229,track,Walls,"Sultan + Shepard, Quilla",255234,36,2012-06-19
+230,track,Never Let You Go,"Dash Berlin, John Dahlbäck, BullySongs",257988,0,2014-08-29
+231,track,What About Us - Cash Cash Remix,"P!nk, Cash Cash",233902,46,2017-09-15
+232,track,Safe,Dimitri Vangelis & Wyman,225230,46,2021-10-01
+233,track,Kuaga (Lost Time) - Radio Edit,Pierce Fulton,177414,45,2015-06-07
+234,track,Million Voices - Radio Edit,Otto Knows,192866,68,2012-01-01
+235,track,Freeze Time,"Manse, Alice Berg",195000,32,2015-04-27
+236,track,Wasting Moonlight,Sick Individuals,204375,42,2014-07-14
+237,track,Last Night Of Our Lives - Radio Edit,"Manse, Niclas Lundin",181500,29,2015-12-11
+238,track,Halfway There (feat. Lena Leon),"Tiësto, Dzeko, Lena Leon",195000,32,2019-03-15
+239,track,Hey Child,Ryos,198750,24,2020-07-31
+240,track,Somebody - Stadiumx Edit,"Metrush, GSPR, Stadiumx",196413,33,2020-05-14
+241,track,Hold On,Matt Nash,172222,18,2020-02-06
+242,track,U,"Omnia, Whiteout",185080,29,2019-08-02
+243,track,With Me,"Dastic, Amanda Collis",183750,22,2020-08-07
+244,track,Dreamers,"Mike Perry, Dimitri Vangelis & Wyman, Barefoot",170714,41,2023-04-21
+245,track,Pressure - Alesso Remix,"Nadia Ali, Starkillers, Alex Kenji, Alesso",368000,59,2011-05-30
+246,track,Neon (Mix Cut) - Ryos Remix,"Thomas Hayes, Joni Fatora",87270,31,2015-12-04
+247,track,Silhouettes - Original Radio Edit,Avicii,211880,58,2012-04-27
+248,track,Without You,Alesso,143440,46,2023-06-02
+249,track,Back To Paradise,"Ferry Corsten, Haris",195920,40,2016-02-26
+250,track,Hurricane,"Martin Garrix, Sentinel, Bonn",198867,60,2023-06-02
+251,track,Good Things Fall Apart (with Jon Bellion) [Tiësto's Big Room Remix],"ILLENIUM, Jon Bellion, Tiësto",247384,37,2019-07-12
+252,track,Keep On Loving You,Third Party,275624,37,2023-06-16
+253,track,Something Something Champs (feat. Zip Zip Through The Night) - Radio Edit,"Kaskade, MOGUAI, Zip Zip Through The Night",224281,23,2013-08-04
+254,track,Anywhere For You - Extended Mix,John Martin,301246,36,2014-01-01
+255,track,Pompeii - Audien Remix,"Bastille, Audien",352968,50,2014-01-01
+256,track,Here Right Now,"Suspect 44, RUMORS",225139,28,2015-07-20
+257,track,Float Alone,"Askery, Lash, Laurell",190976,23,2015-01-19
+258,track,心臓 (DubVision Remix) - SACRA BEATS Singles,"Eir Aoi, DubVision",249279,18,2022-11-25
+259,track,You - Still Young Remix,"Galantis, Still Young",353163,17,2014-05-26
+260,track,Together,"Martin Garrix, Matisse & Sadko",221274,50,2016-10-20
+261,track,Forever,"Martin Garrix, Matisse & Sadko",218437,53,2017-10-20
+262,track,Dragon - Radio Edit,"Martin Garrix, Matisse & Sadko",196670,41,2015-07-20
+263,track,Another Love - Dimitri Vangelis & Wyman Remix,"Tom Odell, Dimitri Vangelis, Wyman",204413,49,2014-09-23
+264,track,In My Mind - Axwell Radio Edit,"Ivan Gough, Feenixpawl, Georgi Kay, Axwell",185624,65,2012-01-30
+265,track,Good Love - Alesso Remix,DEVolution,406453,30,2012-05-20
+266,track,Bring You To Life (Transcend) (feat. RAS) - Vibe Remix,"Steve Aoki, Rune RK, Ras, Vibe",319056,0,2014-06-13
+267,track,Whole Again (feat. John Martin),"Steve Aoki, KAAZE, John Martin",210240,0,2022-07-01
+268,track,Won't Forget This Time ft. John Martin,"Steve Aoki, KAAZE, John Martin",201360,32,2023-08-04
+269,track,Warriors,"Paris Blohm, Nevlin, Romysa",169680,39,2019-02-06
+270,track,Left Behinds,"Paris Blohm, Taylr Renee",180014,43,2014-06-09
+271,track,Howl at the Moon - Radio Edit,"Stadiumx, Taylr Renee",183750,0,2014-05-20
+272,track,Don't You Worry Child,"Swedish House Mafia, John Martin",403493,47,2012-09-14
+273,track,One in a Million - David Guetta Remix,"Bebe Rexha, David Guetta",159665,42,2023-09-22
+274,track,Drowning - Avicii Remix,"Armin van Buuren, Laura V, Avicii",204321,47,2011-03-15
+275,track,Scared To Be Lonely - DubVision Remix,"Martin Garrix, Dua Lipa, DubVision",190866,36,2017-03-17
+276,track,Hold On & Believe (feat. The Federal Empire),"Martin Garrix, The Federal Empire",234389,38,2016-10-28
+277,track,If We’ll Ever Be Remembered,"Martin Garrix, Shaun Farrugia",210505,41,2022-04-29
+278,track,Aurora,"Martin Garrix, Blinders",210468,40,2022-04-26
+279,track,Language,Porter Robinson,368475,54,2012-08-12
+280,track,You Got The Love (feat. Jules Buckley & The Heritage Orchestra) - Tiësto Remix,"Pete Tong, Becky Hill, Tiësto, Jules Buckley, The Heritage Orchestra",186190,45,2022-05-20
+281,track,Everyday Of My Life,Third Party,379802,38,2014-05-27
+282,track,Without You,Third Party,234945,33,2017-02-24
+283,track,Breathe - Dimitri Vangelis & Wyman Remix,"Seeb, Neev, Dimitri Vangelis & Wyman",198948,37,2016-06-24
+284,track,Phantom,Dimitri Vangelis & Wyman,242950,37,2018-06-29
+285,track,Cool,"Alesso, Roy English",221400,59,2015-05-22
+286,track,I Love It (feat. Charli XCX) - Tiësto Remix,"Icona Pop, Charli xcx, Tiësto",239680,42,2013-06-11
+287,track,Shadow of the Sun - Mako Remix,"Max Elto, Mako",348571,35,2014-06-10
+288,track,Lullaby,"R3HAB, Mike Williams",160183,4,2018-08-25
+289,track,Where I'll Be Waiting,"Rich Edwards, Cozi Zuehlsdorff",193433,41,2016-04-29
+290,track,Nobody But You,"WildOnes, David Julien",223125,43,2016-05-20
+291,track,Beam - Dannic Radio Mix,"Mako, Angel Taylor, Dannic",168838,42,2013-12-16
+292,track,Carry You,"Martin Garrix, Third Party, Oaks, Declan J Donovan",215905,64,2024-02-16
+293,track,Dying for You (feat. Alex Aris) - Radio Edit,"Otto Knows, Lindsey Stirling, Alex Aris",198970,50,2016-01-15
+294,track,Overdrive (feat. Norma Jean Martine),"Ofenbach, Norma Jean Martine",155905,77,2023-10-06
+295,track,What Took You So Long,"Armin van Buuren, Gryffin",211058,56,2024-03-22
+296,track,If It Wasn't For You,Alesso,232480,49,2015-05-22
+297,track,Beautiful Heartbeat - Avicii Remix,"MORTEN, Frida Sundemo, Avicii",314000,41,2017-04-13
+298,track,Faded - Dash Berlin Remix,"Alan Walker, Dash Berlin",215413,43,2016-04-29
+299,track,Harmony - Mix Cut,"Nicky Romero, Stadiumx",225000,18,2016-01-04
+300,track,Are You With Me - Dash Berlin Remix,"Lost Frequencies, Dash Berlin",168095,41,2015-05-15
+301,track,Heartbeat - Nicky Romero Edit,"Magnificence, Alec Maire, Brooke Forman, Nicky Romero",302000,12,2017-06-30
+302,track,Reckless,"Gareth Emery, Wayward Daughter",202353,44,2016-04-01
+303,track,You're Gonna Love Again,NERVO,201306,44,2015-07-24
+304,track,Braver Love,"ARTY, Conrad Sewell",213760,33,2015-10-09
+305,track,Gravity (feat. Tyler Shaw),"Frank Walker, Tyler Shaw",183075,41,2024-05-24
+306,track,Strobe - Radio Edit,deadmau5,214186,51,2010-01-01
+307,track,Wherever You Are,"Martin Garrix, DubVision, Shaun Farrugia",207992,53,2024-06-07
+308,track,Breakaway,"Martin Garrix, Mesto, WILHELM",165000,59,2024-02-23
+309,track,Hey - Matisse & Sadko Remix,"FÄIS, AFROJACK, Matisse & Sadko",292500,25,2016-07-08
+310,track,Colors,"Tritonal, Paris Blohm, Sterling Fox",225972,0,2014-04-29
+311,track,Find You,"Martin Garrix, Justin Mylo, Dewain Whitmore",228750,38,2022-04-22
+312,track,Redux,DubVision,374173,8,2013-03-22
+313,track,Take My Breath Away,Alesso,188710,50,2016-10-21
+314,track,All I Wanna Do,Sentinel,209014,21,2021-08-27
+315,track,Gravity,"Martin Garrix, Sem Vox, Jaimes",285472,59,2024-10-18
+316,track,Under Control (feat. Hurts),"Calvin Harris, Alesso, Hurts",184280,73,2014-10-31
+317,track,Lies (Otto Knows Remix),BURNS,378999,41,2012-09-16
+318,track,Believe,Third Party,211905,48,2024-05-03
+319,track,Paradise,"Third Party, Romeo Blanco",204921,46,2024-12-06
+320,track,The Spark,"AFROJACK, Spree Wilson",240893,57,2014-01-01
+321,track,Angels For Each Other,"Martin Garrix, Arijit Singh",215076,63,2025-03-13
+322,track,Time Is On Your Side - Radio Edit,"Stadiumx, Dzasko, Delaney Jane",176799,36,2015-08-31
+323,track,Written In Reverse,"Tiësto, Hardwell, Matthew Koma",268267,45,2014-06-13
+324,track,Now That I've Found You,"Martin Garrix, John Martin, Michel Zitron",192631,53,2016-03-11
+325,track,Live My Life,"DubVision, Nicky Romero, Oaks",241920,51,2025-04-04
+326,track,Find a Way (feat. Rudy),"Dirty South, Rudy",211428,48,2015-09-03
+327,track,Sex on Fire - NITTI Extended Remix,NITTI,248770,40,2023-03-10
+328,track,Anywhere With You,"AFROJACK, Lucas & Steve, DubVision",158807,53,2021-12-17
+329,track,Falling Apart,Kike Varela,195000,25,2020-09-04
+330,track,Harmony,Matisse & Sadko,180923,44,2025-06-20
+331,track,Allein Allein,"Alok, INNERVERSE, FREY",159375,49,2024-07-26
+332,track,Quantum,"Martin Garrix, Brooks",178593,42,2022-04-08
+333,track,Be There,"Monocule, Emiel Monte, Nicky Romero",224516,39,2025-06-20
+334,track,Nation (Rise Again) (feat. Daniel Gidlund) - Radio Edit,"Third Party, Arias, Daniel Gidlund",219869,39,2015-09-25
+335,track,Our Time,"AFROJACK, Martin Garrix, David Guetta, Amél",161367,73,2025-07-11
+336,track,Endless Dreamers,"DubVision, Sick Individuals",236718,44,2025-06-06
+337,track,Inside Our Hearts,"Martin Garrix, Alesso, Shaun Farrugia",234086,69,2025-07-25
+338,track,Can't Feel My Face - Martin Garrix Remix,"The Weeknd, Martin Garrix",252933,49,2015-11-06
+339,track,Into The Fire,"Matisse & Sadko, Arsnøvä",177738,26,2022-01-21
